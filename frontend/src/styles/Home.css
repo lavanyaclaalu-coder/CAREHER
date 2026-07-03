@@ -1,0 +1,318 @@
+/* PAGE BACKGROUND */
+.top-header {
+    width: 100%;
+    height: 120%;
+    background-color: #b051a9;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+
+.home {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 1s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(225, 129, 232, 0.75);
+    color: #e299ec;
+    width: 100%;
+    position: relative;
+    height: 120px;
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.img {
+    height: 130px;
+    width: 130px;
+    object-fit: contain;
+}
+
+.logo-container h2 {
+    color: #63215d;
+    font-style: italic !important;
+    font-weight: 700;
+    font-size: 55px;
+    margin: 0;
+    font-family: 'Georgia', serif;
+    /* optional — gives italic a nicer look than default sans-serif italic */
+}
+
+.signup-btn {
+    background: #e6d6ff;
+    color: #450a3c;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: #d3b8ff;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.quote {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* MODULES (Skincare / Haircare / Nutrition / Mental Wellness cards) */
+.grid-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    margin-top: 80px;
+    flex-wrap: wrap;
+}
+
+/* PLUM MODULE CARDS */
+.grid-card {
+    height: 180px;
+    width: 230px;
+
+    border-radius: 28px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    padding: 20px;
+
+    font-size: 20px;
+
+    color: white;
+
+    background: linear-gradient(135deg, #5b0f3b, #8a1f61);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+    text-decoration: none;
+
+    position: relative;
+    overflow: hidden;
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.grid-card:hover {
+    transform: translateY(-8px) scale(1.04);
+}
+
+/* SPECIAL CARD */
+.skincare-card {
+    background: linear-gradient(135deg, #5b0f3b, #8a1f61);
+}
+
+/* TEXT INSIDE CARD */
+.overlay {
+    background: transparent;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.overlay h2 {
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.overlay p {
+    font-size: 15px;
+    color: #f5d8ef;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+.footer {
+    background-color: rgb(50, 9, 41);
+    color: white;
+    padding: 30px 50px;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.contact-link {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 4px 0;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Background - Dark Lavender */
+body {
+    background-color: #2e1a47;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Apply Dark Plum Text Everywhere */
+* {
+    color: #5a0f3d;
+}
+
+/* Optional: headings stronger look */
+h1,
+h2,
+h3 {
+    color: #4b0d36;
+}
+
+/* Buttons */
+button {
+    background-color: #5a0f3d;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7a1b55;
+}
+
+/* Links */
+a {
+    color: #5a0f3d;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.Dashboard-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.s4C4kAVW5tf9TBAdpiAuAAHaEJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+
+/* DASHBOARD PAGE GRID (renamed so it no longer clashes with the homepage .grid-container above) */
+.dashboard-grid-container {
+    width: 100%;
+    min-height: 70vh;
+    display: grid;
+    grid-template-columns: repeat(4, 120px);
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.dashboard-grid-card {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #5b0f3b, #8a1f61);
+    color: white;
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.dashboard-grid-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-grid-card h2 {
+    font-size: 28px;
+    color: #5c3c8c;
+    margin-bottom: 15px;
+}
+
+.dashboard-grid-card p {
+    font-size: 16px;
+    color: #333;
+}

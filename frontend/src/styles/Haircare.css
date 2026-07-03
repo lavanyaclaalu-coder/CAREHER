@@ -1,0 +1,96 @@
+/* Main Container */
+.main-container {
+    background-image: url("https://wallpapers.com/images/hd/haircare-2120-x-1414-wallpaper-1s2shf58aio2mjro.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+/* Form Card */
+.form-card {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.form-card h1 {
+    text-align: center;
+    font-size: 38px;
+    color: #5c3c8c;
+    margin-bottom: 30px;
+}
+
+/* Vertical Form Grid */
+.grid-contain {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+/* Select Fields */
+.grid-contain
+ select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #5c3c8c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Result Card moved BELOW form */
+.result-card {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto 0;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.result-card h2 {
+    color: #5c3c8c;
+    margin-bottom: 20px;
+}
+
+.result-card h3 {
+    color: #5c3c8c;
+    margin-top: 20px;
+}
+
+.result-card p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.result-card ul {
+    padding-left: 20px;
+}

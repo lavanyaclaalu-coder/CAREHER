@@ -1,0 +1,138 @@
+.bmi-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(to bottom, #2d133b, #5c2a72, #d8b4f8);
+    font-family: Arial, sans-serif;
+}
+
+.bmi-title {
+    text-align: center;
+    font-size: 42px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.bmi-quote {
+    text-align: center;
+    color: #f8eaff;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.bmi-form-container {
+    background: white;
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto 60px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.bmi-form-container h2 {
+    text-align: center;
+    color: #5c2a72;
+    margin-bottom: 30px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #8e44ad;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #5c2a72;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7b3f99;
+}
+
+.bmi-result-box {
+    margin-top: 40px;
+    background: #f8f1ff;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.bmi-result-box h3 {
+    text-align: center;
+    color: #5c2a72;
+    margin-bottom: 25px;
+}
+
+.bmi-result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.result-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.result-card h4 {
+    color: #5c2a72;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.result-card p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.bmi-info-section {
+    background: white;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.bmi-info-section h2 {
+    text-align: center;
+    color: #5c2a72;
+    margin-bottom: 20px;
+}
+
+.bmi-info-section p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}

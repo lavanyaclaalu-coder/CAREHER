@@ -1,0 +1,157 @@
+.fitness-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+.fitness-title {
+    font-size: 34px;
+    color: #5b0036;
+    margin-bottom: 8px;
+}
+
+.fitness-subtitle {
+    font-size: 15px;
+    color: #7a5580;
+    margin-bottom: 30px;
+}
+
+/* CATEGORY TABS */
+.fitness-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.fitness-tabs button {
+    flex: 0 0 auto;
+    width: auto;
+    background: #e6d6ff;
+    color: #5b0036;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-size: 13px;
+}
+
+.fitness-tabs button:hover {
+    background: #d3b8ff;
+}
+
+.tab-active {
+    background: #5b0036 !important;
+    color: white !important;
+}
+
+/* SUBTYPE PILLS */
+.fitness-subtypes {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.fitness-subtypes button {
+    width: 180px;
+    /* Change to 160px or 200px if needed */
+    height: 42px;
+    background: #f0e0ff;
+    color: #5b0036;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.fitness-subtypes button:hover {
+    background: #d7b3ff;
+}
+
+.subtype-active {
+    background: #5b0036 !important;
+    color: white !important;
+}
+
+/* VIDEO GRID */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.video-card {
+    display: block;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(91, 0, 54, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(91, 0, 54, 0.15);
+}
+
+.video-thumb-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #e6d6ff;
+}
+
+.video-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.play-badge {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(91, 0, 54, 0.85);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.video-title {
+    padding: 12px 14px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #4d2b4d;
+    text-align: left;
+    line-height: 1.4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 720px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) and (min-width: 721px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
